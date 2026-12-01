@@ -60,4 +60,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-11-28,daily_carousel,Atlanta,clear,LAYERED,change,18110651738133245,"Atlanta: 29° when you leave, 50° when you want the layer off. Swipe for your city. 👇"
 2026-11-29,daily_carousel,Denver,clear,SHIFTING,gear,18083052560742993,"Denver: feels 15° before sunrise, real cold-weather kit. Swipe for your city. 👇"
 2026-11-30,daily_carousel,NYC,heavy_rain,LAYERED,change,18131560289476513,"NYC: rain for part of the day, not all of it. Swipe for your city. 👇"
-2026-12-01,daily_carousel,,,,,pending,
+2026-12-01,daily_carousel,Atlanta,clear,LAYERED,change,18071701409789380,Atlanta: the day moves 22° while you are out in it. Swipe for your city. 👇
