@@ -73,4 +73,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-12-12,daily_carousel,Chicago,light_rain,LAYERED,change,18141402823652291,"Chicago: wet early, dry later, one outfit for both. Swipe for your city. 👇"
 2026-12-13,daily_carousel,Denver,clear,SHIFTING,gear,18121431611016760,"Denver: feels 9° before sunrise, real cold-weather kit. Swipe for your city. 👇"
 2026-12-14,daily_carousel,Chicago,heavy_snow,SHIFTING,gear,17952469863370074,"Chicago: heavy snow, waterproof from the ankles down. Swipe for your city. 👇"
-2026-12-15,daily_carousel,,,,,pending,
+2026-12-15,daily_carousel,Denver,clear,COMPLEX,change,17939179662144733,Denver: a 15° morning in front of a 45° afternoon. Swipe for your city. 👇
