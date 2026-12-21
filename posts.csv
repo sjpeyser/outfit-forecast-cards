@@ -79,4 +79,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-12-18,daily_carousel,Seattle,light_rain,LAYERED,change,18163772569506181,"Seattle: rain comes and goes, the outfit cannot. Swipe for your city. 👇"
 2026-12-19,daily_carousel,Chicago,cloudy,SHIFTING,gear,18083890853780150,"Chicago: feels 12° before sunrise, real cold-weather kit. Swipe for your city. 👇"
 2026-12-20,daily_carousel,Atlanta,partly_cloudy,SHIFTING,change,18119954690270532,"Atlanta: 23° when you leave, 48° when you want the layer off. Swipe for your city. 👇"
-2026-12-21,daily_carousel,,,,,pending,
+2026-12-21,daily_carousel,Denver,cloudy,LAYERED,change,18086707346549640,Denver: a 32° morning in front of a 48° afternoon. Swipe for your city. 👇
