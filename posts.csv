@@ -81,3 +81,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-12-20,daily_carousel,Atlanta,partly_cloudy,SHIFTING,change,18119954690270532,"Atlanta: 23° when you leave, 48° when you want the layer off. Swipe for your city. 👇"
 2026-12-21,daily_carousel,Denver,cloudy,LAYERED,change,18086707346549640,Denver: a 32° morning in front of a 48° afternoon. Swipe for your city. 👇
 2026-12-22,daily_carousel,Atlanta,light_rain,SHIFTING,change,18201982528358216,Atlanta: the day moves 25° while you are out in it. Swipe for your city. 👇
+2026-12-23,daily_carousel,,,,,pending,
