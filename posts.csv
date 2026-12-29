@@ -87,3 +87,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-12-26,daily_carousel,Atlanta,cloudy,SHIFTING,gear,18122904869098841,"Atlanta: feels 20° before sunrise, real cold-weather kit. Swipe for your city. 👇"
 2026-12-27,daily_carousel,Denver,cloudy,SHIFTING,gear,18044314367895835,"Denver: feels 16° before sunrise, real cold-weather kit. Swipe for your city. 👇"
 2026-12-28,daily_carousel,NYC,heavy_rain,SHIFTING,change,18135524158838209,"NYC: rain for part of the day, not all of it. Swipe for your city. 👇"
+2026-12-29,daily_carousel,,,,,pending,
