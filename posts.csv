@@ -91,3 +91,4 @@ date,lane,cover_city,sky_condition,score,confidence,media_id,hook
 2026-12-30,daily_carousel,Denver,cloudy,COMPLEX,change,17960584020318814,Denver: a 18° morning in front of a 50° afternoon. Swipe for your city. 👇
 2026-12-31,daily_carousel,Atlanta,clear,COMPLEX,change,17877735819647687,"Atlanta: 19° when you leave, 45° when you want the layer off. Swipe for your city. 👇"
 2027-01-01,daily_carousel,Denver,cloudy,COMPLEX,change,17956319259055822,Denver: a 20° morning in front of a 49° afternoon. Swipe for your city. 👇
+2027-01-02,daily_carousel,,,,,pending,
